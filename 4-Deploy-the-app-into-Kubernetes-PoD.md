@@ -17,7 +17,7 @@ kubectl create secret docker-registry myregistrykey \
   --docker-password=$DOCKER_PASSWORD \
   --docker-email=$DOCKER_EMAIL
 
-#Step B: Deploy the container on kubernetes
+# Step B: Deploy the container on kubernetes
 
 run the following command 
 
