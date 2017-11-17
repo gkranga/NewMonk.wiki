@@ -18,4 +18,6 @@ from the above command output copy the `container ID` and run the following comm
 Do not kill this container until you finish your labs.
 
 Open another terminal of Ubuntu and perform the following:
-1) create 
+1) create directory in any location
+2) within the directory created above, clone the git https://github.com/gkranga/NewMonk.git
+
