@@ -21,7 +21,7 @@ kubectl create secret docker-registry myregistrykey \
 
 run the following command 
 
-kubectl create -f ecommerce.yml
+kubectl create -f newmonk.yml
 ![](https://github.com/gkranga/teamcgbb/blob/master/images/deploy%20pod.png)
 
 validate that the pod is deployed successfully. It will take some time for the image to be pulled and the final status should be shown as below:
