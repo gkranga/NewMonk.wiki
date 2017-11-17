@@ -2,7 +2,7 @@ Open the ubuntu terminal:
 1) cd to directory where you have cloned the git repo in step 1
 2) cd <clone directory>/Newmonk/containers/
 3) cd appcontainer
-4) sudo docker build -t <dockerhub userid>/newmonkapp .
+4) sudo docker build -t "<dockerhub userid>/newmonkapp" .
 3) cd mysqlcontainer
 4) sudo docker build -t <dockerhub userid>/newmonkmysql .
 3) cd eccontainer
